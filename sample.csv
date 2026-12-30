@@ -1,0 +1,17 @@
+invoice_id,date,customer,amount,status
+INV-001,2026-11-01,Northwind Demo,1250.00,paid
+INV-002,2026-11-02,Olive Studio,780.00,pending
+INV-003,2026-11-03,Atlas Sample Co,225.50,overdue
+INV-004,2026-11-04,Maple Works,900.00,paid
+INV-005,2026-11-05,Harbor Retail,430.00,pending
+INV-006,2026-11-06,Meadow Design,310.00,paid
+INV-007,2026-11-07,Northwind Demo,120.00,overdue
+INV-008,2026-11-08,Olive Studio,75.25,paid
+INV-009,2026-11-09,Atlas Sample Co,60.00,pending
+INV-010,2026-11-10,Maple Works,110.00,paid
+INV-011,2026-11-31,Harbor Retail,40,paid
+INV-012,2026-11-12,Meadow Design,-20,paid
+INV-013,2026-11-13,,100,pending
+INV-014,2026-11-14,Harbor Retail,12.345,urgent
+INV-015,2026-11-15,Meadow Design,200,paid
+inv-015,2026-11-15,Meadow Design,200,paid

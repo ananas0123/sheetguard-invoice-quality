@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+valid_invoices.csv
+invoice_exceptions.csv
